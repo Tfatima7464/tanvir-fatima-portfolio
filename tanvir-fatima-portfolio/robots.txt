@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /editor.html
 
-Sitemap: https://tanvir-fatima-portfolio-sepia.vercel.app/sitemap.xml
+Sitemap: https://drtanvirfatima.vercel.app/sitemap.xml
