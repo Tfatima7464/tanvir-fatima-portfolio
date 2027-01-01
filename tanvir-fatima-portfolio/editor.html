@@ -190,7 +190,7 @@ details.adv>summary{cursor:pointer;font-weight:600;color:var(--navy)}
   function textFromB64(b) { return new TextDecoder().decode(bytesFromB64(b)); }
 
   /* ---------------- configuration ---------------- */
-  var DEFAULTS = { owner: 'altafhussain-ah', repo: 'tanvir-fatima-portfolio', branch: 'main', base: 'tanvir-fatima-portfolio/', liveUrl: 'https://dr-tanvir-fatima.vercel.app/' };
+  var DEFAULTS = { owner: 'Tfatima7464', repo: 'tanvir-fatima-portfolio', branch: 'main', base: 'tanvir-fatima-portfolio/', liveUrl: location.origin + '/' };
   var cfg = Object.assign({}, DEFAULTS);
   try { Object.assign(cfg, JSON.parse(LS.get('siteEditor.cfg') || '{}')); } catch (e) {}
   var token = SS.get('siteEditor.token') || LS.get('siteEditor.token') || '';
